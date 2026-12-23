@@ -6,10 +6,10 @@
   "description": "Query and safely update Markdown checkboxes across the current vault.",
   "publisher": {
     "name": "Denote",
-    "url": "https://github.com/mbianchidev/denote"
+    "url": "https://github.com/denote-io/denote"
   },
   "license": "MIT",
-  "repository": "https://github.com/mbianchidev/denote",
+  "repository": "https://github.com/denote-io/denote-task-lists",
   "icon": "icon.svg",
   "category": "productivity",
   "compatibility": {
