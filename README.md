@@ -47,7 +47,7 @@ Published versions are immutable. To release a change:
 ## History
 
 This plugin was developed in `plugins/task-lists` of
-[mbianchidev/denote](https://github.com/mbianchidev/denote), whose history for
+[denote-io/denote](https://github.com/denote-io/denote), whose history for
 this directory is preserved here. `releases.json` records every version
 published from that repository, with its source commit there, original asset
 URL, size, and SHA-256 digest.
@@ -55,7 +55,7 @@ URL, size, and SHA-256 digest.
 [v0.1.5](https://github.com/denote-io/denote-task-lists/releases/tag/v0.1.5) republishes the identical archive Denote
 already offers (`f32374f156f502971c564603031dd8b125ed4ef5a2aa60091bdf3b40144e76da`, 70761 bytes),
 built from source commit `75937a627d157f7698703485a5cb686cab9bb576` in
-mbianchidev/denote. The source in this repository is unchanged from that commit.
+denote-io/denote. The source in this repository is unchanged from that commit.
 
 CI rebuilds that version and checks it matches the published archive byte for
 byte, so a source change cannot ship without a version bump.
