@@ -1,6 +1,6 @@
 {
   "name": "@denote/plugin-task-lists",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "private": true,
   "description": "Query and safely update Markdown checkboxes across the current vault.",
   "license": "MIT",
@@ -28,7 +28,7 @@
     "dev": "denote-plugin dev"
   },
   "dependencies": {
-    "@denote/plugin-sdk": "github:denote-io/denote-plugin-sdk#v0.1.0",
+    "@denote/plugin-sdk": "github:denote-io/denote-plugin-sdk#v0.3.0",
     "mdast-util-from-markdown": "^2.1.0",
     "mdast-util-gfm-task-list-item": "^2.0.0",
     "micromark-extension-gfm-task-list-item": "^2.1.0"
@@ -38,7 +38,7 @@
     "acorn": "^8.19.0",
     "jsdom": "^31.0.1",
     "pako": "3.0.3",
-    "tar": "^7.5.23",
+    "tar": "^8.1.5",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "8.3.8",
